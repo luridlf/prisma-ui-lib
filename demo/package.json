@@ -1,0 +1,23 @@
+{
+  "name": "prisma-ui-lib-demo",
+  "version": "1.0.0",
+  "description": "Demo app for Prisma UI Lib",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "prisma-ui-lib": "file:.."
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.10",
+    "tailwindcss": "^3.4.19",
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.10"
+  }
+}

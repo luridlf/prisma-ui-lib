@@ -1,0 +1,50 @@
+/**
+ * Prisma UI Lib - Global Styles
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Component Styles */
+@layer components {
+  /* Button Custom Styles */
+  .btn-base {
+    @apply rounded-lg font-semibold transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+
+  /* Card Custom Styles */
+  .card-base {
+    @apply rounded-xl transition-all duration-300;
+  }
+
+  /* Input Custom Styles */
+  .input-base {
+    @apply rounded-lg border-2 border-transparent transition-all duration-300;
+  }
+
+  /* Badge Custom Styles */
+  .badge-base {
+    @apply inline-flex items-center rounded-full px-3 py-1 text-sm font-medium;
+  }
+
+  /* Alert Custom Styles */
+  .alert-base {
+    @apply rounded-lg p-4 border-l-4;
+  }
+}
+
+/* Utility Classes */
+@layer utilities {
+  .truncate-lines-2 {
+    @apply line-clamp-2;
+  }
+
+  .truncate-lines-3 {
+    @apply line-clamp-3;
+  }
+
+  .smooth-transition {
+    @apply transition-all duration-300 ease-in-out;
+  }
+}
